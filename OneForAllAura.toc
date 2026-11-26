@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: OneForAllAura
+## Title-frFR: OneForAllAura
+## Notes: Icones flottantes pour les sorts conditionnels (+ vert / - rouge) et les sorts prets apres un delai de recuperation (+). Necessite OneForAll.
+## Notes-frFR: Icones flottantes pour les sorts conditionnels (+ vert / - rouge) et les sorts prets apres un delai de recuperation (+). Necessite OneForAll.
+## Author: Vous
+## Version: 3.0.0
+## Dependencies: OneForAll
+## SavedVariables: OneForAllAuraDB
+
+OneForAllAura.lua
