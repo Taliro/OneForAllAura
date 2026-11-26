@@ -1,5 +1,6 @@
 ## Interface: 16001
 ## Title: OneForAllAura
+## IconTexture: Interface\AddOns\OneForAllAura\icon
 ## Title-frFR: OneForAllAura
 ## Notes: Icones flottantes pour les sorts conditionnels (+ vert / - rouge) et les sorts prets apres un delai de recuperation (+). Necessite OneForAll.
 ## Notes-frFR: Icones flottantes pour les sorts conditionnels (+ vert / - rouge) et les sorts prets apres un delai de recuperation (+). Necessite OneForAll.
